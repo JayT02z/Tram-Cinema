@@ -1,5 +1,53 @@
 // data/movies.ts
 const MOVIES = [
+{
+    id: 320,
+    title: "Hope Vùng Tử Địa",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/8/14/hope-500_1786678741370.jpg",
+    category: "Giật gân",
+    country: "Hàn Quốc",
+    type: "Vietsub",
+    youtubeId: "N45eWotaGxU",
+    new: true,
+    duration: 157,
+  },
+  {
+    id: 319,
+    title: "Câu Chuyện Đồ Chơi 5",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/6/1/toy-story-5-500_1780307783575.jpg",
+    category: "Hoạt hình",
+    country: "Âu Mỹ",
+    type: "Vietsub",
+    youtubeId: "BXN2fTDtak8",
+    new: true,
+    duration: 102,
+  },
+  {
+    id: 318,
+    title: "Bẫy Tiền: Cú Lừa Tiền Tỷ",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/3/23/bay-tien-500_1774258843077.jpg",
+    category: "Giật gân",
+    country: "Việt Nam",
+    type: "Gốc",
+    youtubeId: "HF5G-ErImac",
+    new: true,
+    duration: 113,
+  },
+  {
+    id: 317,
+    title: "Quỷ Quyệt: Ranh Giới Vô Định",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/8/11/insidious-sneak-500_1786436825174.jpg",
+    category: "Kinh dị",
+    country: "Âu Mỹ",
+    type: "Vietsub",
+    youtubeId: "bmDLI7kCPPw",
+    new: true,
+    duration: 106,
+  },
   {
     id: 316,
     title: "Ngày Tàn Của Phố Oak",
@@ -12,18 +60,18 @@ const MOVIES = [
     new: true,
     duration: 100,
   },
-  // {
-  //   id: 315,
-  //   title: "Người Nhện: Khởi Đầu Mới",
-  //   image:
-  //     "https://cdn.galaxycine.vn/media/2026/7/22/spiderman-brand-new-day-2_1784708394982.jpg",
-  //   category: "Hành động",
-  //   country: "Âu Mỹ",
-  //   type: "Vietsub",
-  //   youtubeId: "b_FbrHg9118",
-  //   new: true,
-  //   duration: 145,
-  // },
+  {
+    id: 315,
+    title: "Người Nhện: Khởi Đầu Mới",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/7/22/spiderman-brand-new-day-2_1784708394982.jpg",
+    category: "Hành động",
+    country: "Âu Mỹ",
+    type: "Vietsub",
+    youtubeId: "b_FbrHg9118",
+    new: true,
+    duration: 145,
+  },
   {
     id: 314,
     title: "Ma Tù",
@@ -1352,17 +1400,6 @@ const MOVIES = [
     country: "Âu Mỹ",
     type: "Vietsub",
     youtubeId: "rUSdnuOLebE",
-    new: false,
-  },
-  {
-    id: 194,
-    title: "M3GAN 2.0",
-    image:
-      "https://iguov8nhvyobj.vcdn.cloud/media/catalog/product/cache/1/image/c5f0a1eff4c394a251036189ccddaacd/m/g/mg2_mainposter_400x633.jpg",
-    category: "Kinh dị",
-    country: "Âu Mỹ",
-    type: "Vietsub",
-    youtubeId: "ek7XNYoCpAM",
     new: false,
   },
   {
