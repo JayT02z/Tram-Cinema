@@ -1,5 +1,53 @@
 // data/movies.ts
 const MOVIES = [
+  {
+    id: 324,
+    title: "The Odyssey",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/5/6/the-oddysey-500_1778060370554.jpg",
+    category: "Hành động",
+    country: "Âu Mỹ",
+    type: "Vietsub",
+    youtubeId: "hk0JVCJ8NOA",
+    new: true,
+    duration: 173,
+  },
+  {
+    id: 323,
+    title: "Phí Phông: Quỷ Máu Rừng Thiêng",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/3/24/phi-phong-500_1774326781870.jpg",
+    category: "Kinh dị",
+    country: "Việt Nam",
+    type: "Gốc",
+    youtubeId: "ZAp-ShwDXoU",
+    new: true,
+    duration: 120,
+  },
+  {
+    id: 322,
+    title: "Quỷ Bắt Hồn",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/6/18/qu-bat-hon-500_1781764996901.jpg",
+    category: "Kinh dị",
+    country: "Việt Nam",
+    type: "Gốc",
+    youtubeId: "63exBhBmCf0",
+    new: true,
+    duration: 103,
+  },
+  {
+    id: 321,
+    title: "Vùng Đất Quỷ Dữ",
+    image:
+      "https://cdn.galaxycine.vn/media/2026/9/18/resident-evil-2_1789726548627.jpg",
+    category: "Giật gân",
+    country: "Âu Mỹ",
+    type: "Vietsub",
+    youtubeId: "0mXJ5q5cgBE",
+    new: true,
+    duration: 94,
+  },
 {
     id: 320,
     title: "Hope Vùng Tử Địa",
